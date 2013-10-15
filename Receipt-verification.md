@@ -80,3 +80,8 @@ No matter if you use a custom or reference verificator, you will need to set it 
 ```
 
 Bear in mind that `receiptVerificator` is a weak property. In the above example the app delegate is responsible of retaining the verificator.
+
+# For iOS 5.x
+
+There is a known vulnerability in iOS 5.1 or lower related to app-side receipt verification. RMStore does not address this vulnerability. If you are using `RMStoreTransactionReceiptVerificator` in iOS 5.x, please read this [technical note](https://developer.apple.com/library/ios/releasenotes/StoreKit/IAP_ReceiptValidation/index.html#//apple_ref/doc/uid/TP40012484
+). 
