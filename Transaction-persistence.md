@@ -67,6 +67,13 @@ You will be obfuscating `RMStoreTransaction` instances, an analogue of `SKPaymen
 
 #Custom persistence
 
+RMStore delegates transaction persistence via the `trasactionPersistor` property, enabling you to provide your own implementation using the `RMStoreTransactionPersistor` protocol:
+
+```objective-c
+- (void)persistTransaction:(SKPaymentTransaction*)transaction;
+```
+
+Query methods are not part of the protocol. It's up to you to decide how to implement them, as well as how much information of the transaction will be persisted.
 
 #Setting the persistor
 
