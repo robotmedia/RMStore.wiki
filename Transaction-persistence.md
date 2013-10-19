@@ -15,6 +15,27 @@ To use `RMStoreKeychainPersistence` add the following files to your project from
 
 You will also need to link against `Security.framework`.
 
+###Working with non-consumables
+
+Non-consumables can only be purchased once. To know if a non-consumable has been purchased:
+
+```objective-c
+RMStoreKeychainPersistence *persistence = [RMStore defaultStore].transactionPersistor;
+BOOL purchased = [persistence isPurchasedProductOfIdentifier:@"fabulousIdol"];
+```
+###Working with consumables
+
+Consumables can be purchased more than once and typically will be consumed at most once per purchase. Here is how you would normally operate with a non-consumable:
+
+```objective-c
+RMStoreKeychainPersistence *persistence = [RMStore defaultStore].transactionPersistor;
+NSInteger purchaseCount = [persistence countProductOfdentifier:@"banana"];
+if (purchaseCount > 0)
+{
+    BOOL success = [persistence consumeProductOfIdentifier:@"banana"];
+}
+```
+
 ##RMStoreUserDefaultsPersistence
 
 ###Setup
@@ -58,4 +79,3 @@ No matter if you use a custom or reference persistor, you will need to set it at
 Bear in mind that `transactionPersistor` is a weak property. In the above example the app delegate is responsible of retaining the persistor.
 
 #Using the receipt
-
