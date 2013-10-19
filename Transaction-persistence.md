@@ -2,6 +2,10 @@ RMStore delegates transaction persistence and provides two optional reference im
 
 #Reference implementations
 
+RMStore provides transaction persistence via `RMStoreKeychainPersistence` (using the Keycahin) and `RMStoreUserDefaultsPersistence` (using `NSUserDefaults`). 
+
+Neither is intended as a fail-proof solution and, if security is a real concern, you might want to avoid using an open source implementation for transaction persistence. That said, the reference persistors should provide a good starting point for your own implementation. 
+
 ##RMStoreKeychainPersistence
 
 `RMStoreKeychainPersistence` is the reference implementation for persisting transactions in the Keychain. Given that the Keychain is not intended for storing complex structures, `RMStoreKeychainPersistence` only persists product identifiers and their stock.
