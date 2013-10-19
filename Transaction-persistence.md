@@ -113,3 +113,7 @@ No matter if you use a custom or reference persistor, you will need to set it at
 Bear in mind that `transactionPersistor` is a weak property. In the above example the app delegate is responsible of retaining the persistor.
 
 #Using the receipt
+
+Starting with iOS 7, transactions of non-consumables and auto-renewable subscriptions are always included in the app receipt. This is not the case for consumables and non-renewing subscriptions, whose transactions are included only once. 
+
+For apps offering non-consumables and auto-renewable subscriptions, querying the receipt might be enough to satisfy their transaction persistence needs. RMStore also provides optional classes to parse (`RMAppReceipt`) and verify (`RMStoreAppReceiptVerificator`) the app receipt. For more information, see [Receipt verification](https://github.com/robotmedia/RMStore/wiki/Receipt-verification).
