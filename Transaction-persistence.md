@@ -65,6 +65,27 @@ By default `RMStoreUserDefaultsPersistence` stores transactions in `NSUserDefaul
 
 You will be obfuscating `RMStoreTransaction` instances, an analogue of `SKPaymentTransaction` which supports `NSCopying`, unlike the original. This should make your work a little simpler.
 
+###Working with non-consumables
+
+Non-consumables can only be purchased once. To know if a non-consumable has been purchased:
+
+```objective-c
+RMStoreUserDefaultsPersistence *persistence = [RMStore defaultStore].transactionPersistor;
+BOOL purchased = [persistence isPurchasedProductOfIdentifier:@"fabulousIdol"];
+```
+###Working with consumables
+
+Consumables can be purchased more than once and typically will be consumed at most once per purchase. Here is how you would normally operate with a non-consumable:
+
+```objective-c
+RMStoreUserDefaultsPersistence *persistence = [RMStore defaultStore].transactionPersistor;
+NSInteger purchaseCount = [persistence countProductOfdentifier:@"banana"];
+if (purchaseCount > 0)
+{
+    BOOL success = [persistence consumeProductOfIdentifier:@"banana"];
+}
+```
+
 #Custom persistence
 
 RMStore delegates transaction persistence via the `trasactionPersistor` property, enabling you to provide your own implementation using the `RMStoreTransactionPersistor` protocol:
