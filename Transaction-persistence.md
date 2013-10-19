@@ -42,6 +42,8 @@ if (purchaseCount > 0)
 
 ##RMStoreUserDefaultsPersistence
 
+`RMStoreUserDefaultsPersistence` is the reference implementation for persisting transactions in `NSUserDefaults`. It stores more information about transactions than `RMStoreKeychainPersistence` with the trade-off that user defaults are much less secure.
+
 ###Setup
 
 To use `RMStoreUserDefaultsPersistence` add the following files to your project from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional):
