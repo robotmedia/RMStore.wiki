@@ -15,7 +15,7 @@ Neither is intended as a fail-proof solution and, if security is a real concern,
 To use `RMStoreKeychainPersistence` add the following files to your project from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional):
 
 * [RMStoreKeychainPersistence.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreKeychainPersistence.h)
-* [RMStoreKeychainPersistence.m]((https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreKeychainPersistence.m)
+* [RMStoreKeychainPersistence.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreKeychainPersistence.m)
 
 You will also need to link against `Security.framework`.
 
@@ -49,9 +49,9 @@ if (purchaseCount > 0)
 To use `RMStoreUserDefaultsPersistence` add the following files to your project from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional):
 
 * [RMStoreTransaction.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransaction.h)
-* [RMStoreTransaction.m]((https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransaction.m)
+* [RMStoreTransaction.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransaction.m)
 * [RMStoreUserDefaultsPersistence.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreUserDefaultsPersistence.h)
-* [RMStoreUserDefaultsPersistence.m]((https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreUserDefaultsPersistence.m)
+* [RMStoreUserDefaultsPersistence.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreUserDefaultsPersistence.m)
 
 ###Obfuscation
 
