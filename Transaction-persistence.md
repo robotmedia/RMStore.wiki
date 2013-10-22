@@ -29,7 +29,7 @@ BOOL purchased = [persistence isPurchasedProductOfIdentifier:@"fabulousIdol"];
 ```
 ###Working with consumables
 
-Consumables can be purchased more than once and typically will be consumed at most once per purchase. Here is how you would normally operate with a non-consumable:
+Consumables can be purchased more than once and typically will be consumed at most once per purchase. Here is how you would normally operate with a consumable:
 
 ```objective-c
 RMStoreKeychainPersistence *persistence = [RMStore defaultStore].transactionPersistor;
