@@ -62,7 +62,9 @@ RMStore delegates receipt verification, enabling you to provide your own impleme
                            failure:(void (^)(NSError *error))failureBlock;
 ```
 
-Call `successBlock` if the receipt passes verification, and `failureBlock` in any other case.
+Call `successBlock` if the receipt passes verification, and `failureBlock` if it fails. 
+
+If you are unable to complete the verification (e.g., due to connectivity issues), do not call either block. The transaction will not be finished, and StoreKit will notify RMStore of the pending transaction at some later point. You might want to notify the user if this happens.
 
 # Setting the verificator
 
