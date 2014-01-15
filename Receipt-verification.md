@@ -23,6 +23,17 @@ After building OpenSSL you will need to add it as a static library:
 
 Check out [RMStoreDemo](https://github.com/robotmedia/RMStore/tree/master/RMStoreDemo) as a reference.
 
+### Adding the Root Certificate
+
+Receipts are signed with the Apple Inc. Root Certificate. In order to verify the receipt signature, you need to include it in your app. The certificate can be downloaded from the [Apple Root Certificate Authority](http://www.apple.com/certificateauthority/).
+
+By default, `RMAppReceipt` will expect the certificate to be a resource named `AppleIncRootCertificate.cer`. You can also set a custom url:
+
+```objective-c
+[RMAppReceipt setAppleRootCertificateURL:myCustomURL];
+```
+If no certificate is found, no signature verification will be performed. `RMStoreAppReceiptVerificator` will still verify that the receipt corresponds to your app, version and has a valid hash.
+
 ### Required files
 
 To use `RMStoreAppReceiptVerificator` add the following files to your project from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional):
