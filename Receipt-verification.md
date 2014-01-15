@@ -45,7 +45,7 @@ To use `RMStoreAppReceiptVerificator` add the following files to your project fr
 
 ### Configuration
 
-To verify the app receipt `RMStoreAppReceiptVerificator` checks the bundle identifier and bundle version compared within. Given that it is possible to modify the app bundle in jailbroken devices, you can provide hardcoded values for the comparison. For example:
+To verify the app receipt `RMStoreAppReceiptVerificator` checks the bundle identifier and bundle version contained within. Given that it is possible to modify the app bundle in jailbroken devices, you can provide hardcoded values for the comparison. For example:
 
 ```objective-c
 _receiptVerificator.bundleIdentifier = @"net.robotmedia.test";
