@@ -41,7 +41,7 @@ To use `RMStoreAppReceiptVerificator` add the following files to your project fr
 * [RMAppReceipt.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMAppReceipt.h)
 * [RMAppReceipt.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMAppReceipt.m)
 * [RMStoreAppReceiptVerificator.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreAppReceiptVerificator.h)
-* [RMStoreAppReceiptVerificator.m]((https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreAppReceiptVerificator.m)
+* [RMStoreAppReceiptVerificator.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreAppReceiptVerificator.m)
 
 ### Configuration
 
