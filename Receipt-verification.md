@@ -61,7 +61,7 @@ _receiptVerificator.bundleVersion = @"1.0";
 To use `RMStoreTransactionReceiptVerificator` add the following files to your project from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional):
 
 * [RMStoreTransactionReceiptVerificator.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransactionReceiptVerificator.h)
-* [RMStoreTransactionReceiptVerificator.m]((https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransactionReceiptVerificator.m)
+* [RMStoreTransactionReceiptVerificator.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransactionReceiptVerificator.m)
 
 #Custom verification
 
