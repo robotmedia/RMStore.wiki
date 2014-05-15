@@ -1,11 +1,18 @@
-The RMStore core is a class single class. Reference implementations for receipt verification and transaction verification are provided as optional modules.
-
-The preferred way to adding RMStore to your project is using [CocoaPods](http://cocoapods.org/) but you can also add it manually.
-
-#Using Cocoapods
+The preferred way for adding RMStore to your project is using [CocoaPods](http://cocoapods.org/):
 
 ```ruby
-pod "RMStore"
+pod 'RMStore', '~> 0.5'
 ```
 
-#Manually
+This will add the RMStore core to your project. RMStore also provides reference implementations for [receipt verification](https://github.com/robotmedia/RMStore/wiki/Receipt-verification) and [transaction persistence](https://github.com/robotmedia/RMStore/wiki/Transaction-persistence), each with its own subspec. To add them:
+
+```ruby
+pod 'RMStore/AppReceiptVerificator'
+pod 'RMStore/KeychainPersistence'
+pod 'RMStore/NSUserDefaultsPersistence'
+pod 'RMStore/TransactionReceiptVerificator'
+```
+
+Bear in mind that `AppReceiptVerificator` depends on the [OpenSSL](https://github.com/CocoaPods/Specs/tree/master/OpenSSL) pod. It might take a while for it to build the first time.
+
+If you don't want or can't use CocoaPods, you can simply copy the files you need from the [RMStore].(https://github.com/robotmedia/RMStore/tree/master/RMStore) directory. The RMStore core is a single class.
