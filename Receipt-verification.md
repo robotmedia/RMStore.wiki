@@ -27,6 +27,7 @@ First, add the following files from [RMStore/Optional](https://github.com/robotm
 * [RMAppReceipt.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMAppReceipt.m)
 * [RMStoreAppReceiptVerificator.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreAppReceiptVerificator.h)
 * [RMStoreAppReceiptVerificator.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreAppReceiptVerificator.m)
+
 RMStore includes [binaries and headers](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional/openssl-1.0.1e) for the latest OpenSSL version at the time of writing `RMStoreAppReceiptVerificator`. However, you might want to build OpenSSL yourself. See https://github.com/x2on/OpenSSL-for-iPhone for a build script.
 
 Then, you will need to add OpenSSL as a static library. RMStore includes [binaries and headers](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional/openssl-1.0.1e) for the latest OpenSSL version at the time of writing `RMStoreAppReceiptVerificator`. However, you might want to build OpenSSL yourself. See https://github.com/x2on/OpenSSL-for-iPhone for a build script.
