@@ -4,19 +4,12 @@ The preferred way for adding RMStore to your project is using [CocoaPods](http:/
 pod 'RMStore', '~> 0.5'
 ```
 
-This will add the RMStore core to your project. RMStore also provides reference implementations for [receipt verification](https://github.com/robotmedia/RMStore/wiki/Receipt-verification) and [transaction persistence](https://github.com/robotmedia/RMStore/wiki/Transaction-persistence), each with its own subspec. To add them:
+This will add the RMStore core to your project. RMStore also provides reference implementations for [receipt verification](https://github.com/robotmedia/RMStore/wiki/Receipt-verification) and [transaction persistence](https://github.com/robotmedia/RMStore/wiki/Transaction-persistence), each with its own subspec that can be added independently:
 
 ```ruby
- # App receipt verification (iOS 7.0 upwards)
 pod 'RMStore/AppReceiptVerificator'
-
-# Transaction receipt verification (deprecated)
 pod 'RMStore/TransactionReceiptVerificator'
-
-# Keychain transaction persistence
 pod 'RMStore/KeychainPersistence'
-
-# NSUserDefaults transaction persistence
 pod 'RMStore/NSUserDefaultsPersistence'
 ```
 
