@@ -10,9 +10,16 @@ Neither is intended as a fail-proof solution and, if security is a real concern,
 
 `RMStoreKeychainPersistence` is the reference implementation for persisting transactions in the Keychain. Given that the Keychain is not intended for storing complex structures, `RMStoreKeychainPersistence` only persists product identifiers and their stock.
 
-###Setup
+### Installation
 
-To use `RMStoreKeychainPersistence` add the following files to your project from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional):
+####Using CocoaPods
+
+```ruby
+pod 'RMStore/KeychainPersistence'
+```
+####Manually
+
+Add the following files from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional) to your project:
 
 * [RMStoreKeychainPersistence.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreKeychainPersistence.h)
 * [RMStoreKeychainPersistence.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreKeychainPersistence.m)
@@ -44,9 +51,16 @@ if (purchaseCount > 0)
 
 `RMStoreUserDefaultsPersistence` is the reference implementation for persisting transactions in `NSUserDefaults`. It stores more information about transactions than `RMStoreKeychainPersistence` with the trade-off that user defaults are much less secure.
 
-###Setup
+### Installation
 
-To use `RMStoreUserDefaultsPersistence` add the following files to your project from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional):
+####Using CocoaPods
+
+```ruby
+pod 'RMStore/NSUserDefaultsPersistence'
+```
+####Manually
+
+Add the following files from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional) to your project:
 
 * [RMStoreTransaction.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransaction.h)
 * [RMStoreTransaction.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransaction.m)
