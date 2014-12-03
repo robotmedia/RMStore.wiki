@@ -1,7 +1,7 @@
 The preferred way for adding RMStore to your project is using [CocoaPods](http://cocoapods.org/):
 
 ```ruby
-pod 'RMStore', '~> 0.6'
+pod 'RMStore', '~> 0.7'
 ```
 
 This will add the RMStore core to your project. RMStore also provides reference implementations for [receipt verification](https://github.com/robotmedia/RMStore/wiki/Receipt-verification) and [transaction persistence](https://github.com/robotmedia/RMStore/wiki/Transaction-persistence), each with its own subspec that can be added independently:
