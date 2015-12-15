@@ -15,7 +15,7 @@ Neither is intended as a fail-proof solution and, if security is a real concern,
 ####Using CocoaPods
 
 ```ruby
-pod 'RMStore/AppReceiptVerifier'
+pod 'RMStore/AppReceiptVerificator'
 ```
 The `AppReceiptVerifier` subspec depends on the [OpenSSL](https://github.com/CocoaPods/Specs/tree/master/OpenSSL) pod, which builds a static library from the OpenSSL. This might take a while the first time.
 
@@ -68,7 +68,7 @@ _receiptVerifier.bundleVersion = @"1.0";
 ####Using CocoaPods
 
 ```ruby
-pod 'RMStore/TransactionReceiptVerifier'
+pod 'RMStore/TransactionReceiptVerificator'
 ```
 ####Manually
 
