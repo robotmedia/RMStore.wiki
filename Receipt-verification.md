@@ -8,7 +8,7 @@ Neither is intended as a fail-proof solution and, if security is a real concern,
 
 ## RMStoreAppReceiptVerifier
 
-`RMStoreAppReceiptVerifier is the reference implementation for local app receipt verification in iOS 7. It uses [OpenSSL](http://www.openssl.org/) to extract the receipt in ASN1 from the PKCS #7 container and then parse the ASN1 data into an object. 
+`RMStoreAppReceiptVerifier` is the reference implementation for local app receipt verification in iOS 7. It uses [OpenSSL](http://www.openssl.org/) to extract the receipt in ASN1 from the PKCS #7 container and then parse the ASN1 data into an object. 
 
 ### Installation
 
