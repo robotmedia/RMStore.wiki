@@ -1,25 +1,25 @@
 RMStore doesn't perform receipt verification by default but provides reference implementations. You can implement your own custom verification or use the reference verifiers provided by the library.
 
-#Reference verifiers
+# Reference verifiers
 
 RMStore provides receipt verification via `RMStoreAppReceiptVerifier` (for iOS 7 or higher) and `RMStoreTransactionReceiptVerifier` (for iOS 6 or lower). 
 
 Neither is intended as a fail-proof solution and, if security is a real concern, you might want to avoid using an open source implementation for your receipt verification code. That said, the reference verifiers should provide a good starting point for your own implementation. 
 
-##RMStoreAppReceiptVerifier
+## RMStoreAppReceiptVerifier
 
 `RMStoreAppReceiptVerifier is the reference implementation for local app receipt verification in iOS 7. It uses [OpenSSL](http://www.openssl.org/) to extract the receipt in ASN1 from the PKCS #7 container and then parse the ASN1 data into an object. 
 
 ### Installation
 
-####Using CocoaPods
+#### Using CocoaPods
 
 ```ruby
 pod 'RMStore/AppReceiptVerificator'
 ```
 The `AppReceiptVerifier` subspec depends on the [OpenSSL](https://github.com/CocoaPods/Specs/tree/master/OpenSSL) pod, which builds a static library from the OpenSSL. This might take a while the first time.
 
-####Manually
+#### Manually
 
 First, add the following files from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional) to your project:
 
@@ -59,25 +59,25 @@ _receiptVerifier.bundleIdentifier = @"net.robotmedia.test";
 _receiptVerifier.bundleVersion = @"1.0";
 ```
 
-##RMStoreTransactionReceiptVerifier
+## RMStoreTransactionReceiptVerifier
 
 `RMStoreTransactionReceiptVerifier` is the reference implementation for transaction receipt verification in iOS 6 or lower. It gets a receipt from `[SKPaymentTransaction transactionReceipt`] and then validates it against Apple's server. This method has been deprecated in iOS 7, and as such the verifier itself is deprecated.
 
 ### Installation
 
-####Using CocoaPods
+#### Using CocoaPods
 
 ```ruby
 pod 'RMStore/TransactionReceiptVerificator'
 ```
-####Manually
+#### Manually
 
 Add the following files from [RMStore/Optional](https://github.com/robotmedia/RMStore/tree/master/RMStore/Optional) to your project:
 
 * [RMStoreTransactionReceiptVerifier.h](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransactionReceiptVerifier.h)
 * [RMStoreTransactionReceiptVerifier.m](https://github.com/robotmedia/RMStore/blob/master/RMStore/Optional/RMStoreTransactionReceiptVerifier.m)
 
-#Custom verification
+# Custom verification
 
 RMStore delegates receipt verification, enabling you to provide your own implementation using the `RMStoreReceiptVerifier` protocol:
 
